@@ -53,4 +53,4 @@ Die App ist nicht mit einem gekauften Entwickler-Zertifikat signiert. Darum warn
 | Esc | Pause |
 | F1 | Hilfe mit allen Tasten |
 
-Hier gibt es nur die fertigen Dateien zum Spielen. Bis auf den FC Montlingen sind alle Gegner, Städte, Stadien und Spielernamen im Spiel erfunden.
+Hier gibt es nur die fertigen Dateien zum Spielen. Im Normalfall sind alle Gegner, Städte, Stadien und Spielernamen erfunden, bis auf den FC Montlingen. Wer im Menü die echte Super League wählt, spielt gegen die echten Clubs mit ihren Namen und Farben, ohne Wappen und in vereinfacht nachgebauten Stadien. Die Spieler bleiben auch dort erfunden.
